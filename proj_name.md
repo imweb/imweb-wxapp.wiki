@@ -6,6 +6,6 @@
 1. **问：** 为何不集中管理所有的小程序项目，比如使用 `lerna` 或者 `Repo`？<br>**答：** 放在一起有以下问题：
       * 语义不合适，项目要比模块/组件语义更大，每个小程序都是相对独立的
       * 开发时需要连带处理其他项目，比如 git clone，git pull，git log 等
-      * 学习成本，记得我们的[宗旨](https://github.com/imweb/imweb-wxapp/wiki/principle)：**纯粹**
+      * 学习成本，记得我们的[原则](https://github.com/imweb/imweb-wxapp/wiki/principle)：**纯粹**
 2. **问：** 为什么要加前缀？<br>**答：** 小程序作为运营工具，我们预测未来将会有许多的小程序项目，因此避免污染正常的核心项目，另外就是方便搜索
 

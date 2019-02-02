@@ -38,4 +38,10 @@ npm run init
 文件，它会告诉你怎么做！
 
 ## 导航
+* [原则](https://github.com/imweb/imweb-wxapp/wiki/principle)
+* [项目名称规范](https://github.com/imweb/imweb-wxapp/wiki/proj_name)
+* [项目结构规范](https://github.com/imweb/imweb-wxapp/wiki/proj_structure)
 * [项目基础能力](https://github.com/imweb/imweb-wxapp/wiki/base_function)
+* [基础工具库【内部】](https://github.com/imweb/imweb-wxapp/wiki/base_utils)
+* [基础组件库【内部】](https://github.com/imweb/imweb-wxapp/wiki/base_components)
+* [经验沉淀](https://github.com/imweb/imweb-wxapp/issues)

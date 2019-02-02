@@ -7,7 +7,7 @@
 * 在腾讯内部 `npm` 仓库中可以搜到
 
 ## 构建
-使用微信小程序官方提供的[命令行工具](https://github.com/wechat-miniprogram/miniprogram-cli)搭建
+使用微信小程序官方提供的[命令行工具](https://github.com/wechat-miniprogram/miniprogram-cli)搭建<br>
 技术栈为：`gulp` + `webpack`
 
 ## 功能

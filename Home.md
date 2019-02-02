@@ -37,6 +37,9 @@ npm run init
 **注意：** 如果你更加喜欢在 `vscode` 中开发，并且希望使用 `postcss` 功能的话，请看下刚刚创建出来的小程序项目的根目录的 `README.md`
 文件，它会告诉你怎么做！
 
+## 重要备忘
+* 目前设置的最低基础库版本是：`2.2.5`，这个需要与时俱进的
+
 ## 导航
 * [原则](https://github.com/imweb/imweb-wxapp/wiki/principle)
 * [项目名称规范](https://github.com/imweb/imweb-wxapp/wiki/proj_name)

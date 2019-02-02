@@ -1,5 +1,5 @@
 # 基础工具库【内部】
-> 基础工具库暂时 for IMWeb Team 内部，外来会开源出来
+> 基础工具库暂时 for IMWeb Team 内部，未来会开源出来
 
 ## 概况
 * 基础库名字：`@tencent/imwxutils`

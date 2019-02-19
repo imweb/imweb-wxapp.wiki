@@ -3,7 +3,7 @@
 ## 前言
 无规矩不成方圆<br>
 这是针对微信小程序项目的开发规范<br>
-也是 [IMWeb Team](https://imweb.github.io/)目前所遵循的开发规范<br>
+也是 [IMWeb Team](https://imweb.github.io/) 目前所遵循的开发规范<br>
 
 这里假定你已经是一位具备前端开发经验的从业人员<br>
 如果你们团队在小程序领域是零经验，零基础<br>
